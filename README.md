@@ -22,3 +22,7 @@
 ## 授權
 
 歡迎自由使用、修改、分享。
+
+## 更新卡片資料
+
+請見 [DATA_RULES.md](DATA_RULES.md)，並使用 `scripts/build_cards.py` 產生 `cards.json`。
